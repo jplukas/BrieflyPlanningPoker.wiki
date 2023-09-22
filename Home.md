@@ -21,5 +21,5 @@ A API ficará em uma instância EC2 da AWS.
 Nota: é importante alocar um IP estático (ou um domínio) à essa instância, para que não precisemos atualizar o endereço da API no frontend toda vez que a instância tiver um novo IP associado. Para isso usaremos o AWS Elastic IP.
 
 ### Banco de dados
-Usaremos uma instância do Amazon RDS para hospedar nosso banco de dados.
+Usaremos uma instância PostgreSQL do Amazon RDS para hospedar nosso banco de dados.
 
